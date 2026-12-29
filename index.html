@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buku Resep dan Menu Masakan Keluarga</title>
+<link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#beranda"><span class="mark"></span>Buku Resep</a>
+  <form id="gsearch" role="search">
+    <input id="gq" type="search" placeholder="Cari resep (nama, kategori, bahan)..." aria-label="Cari resep">
+  </form>
+</header>
+<div class="layout">
+  <nav id="side" aria-label="Menu utama">
+    <a href="#beranda" data-p="beranda">Beranda</a>
+    <a href="#kategori" data-p="kategori">Kategori</a>
+    <a href="#resep" data-p="resep">Resep</a>
+    <a href="#favorit" data-p="favorit">Favorit</a>
+    <a href="#rekap" data-p="rekap">Rekap</a>
+  </nav>
+  <main id="main"></main>
+</div>
+<dialog id="dlg">
+  <p id="dlgText"></p>
+  <form method="dialog" class="row"><button id="dlgOk" class="btn danger" value="ok">Hapus</button><button id="dlgNo" class="btn" value="no">Batal</button></form>
+</dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="app.js?v=4"></script>
+</body>
+</html>
