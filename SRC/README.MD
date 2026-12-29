@@ -1,1 +1,0 @@
-SUMBER / SOURCE 
